@@ -1174,6 +1174,7 @@ button, input, textarea { font: inherit; }
     left: 0;
     top: 24px;
     width: 165px;
+    z-index: 2;
   }
 
   .orbit-float {
