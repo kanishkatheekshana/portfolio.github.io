@@ -1,0 +1,597 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050916">
+  <meta name="description" content="Theekshana Fernando - ICT Undergraduate and Future Software Developer. Explore my skills, projects and portfolio.">
+
+  <title>Theekshana Fernando — ICT Undergraduate & Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <canvas id="world" aria-hidden="true"></canvas>
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+
+  <!-- HEADER -->
+  <header class="header">
+
+    <a class="logo" href="#home">
+      <span class="logo-symbol">T F</span>
+      <span>
+        <b>Theekshana Fernando</b>
+        <small>IT STUDENT / DEVELOPER</small>
+      </span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle"
+      aria-label="Toggle menu" aria-expanded="false">☰</button>
+
+    <nav id="navigation">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#skills">Skills</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-link" href="#education">Education</a>
+    </nav>
+
+    <!-- NAVBAR TALK TO ME BUTTON -->
+    <a class="header-contact" href="#contact">
+      Talk to Me <span>↗</span>
+    </a>
+
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero section-wrap" id="home">
+
+      <div class="hero-copy reveal">
+
+        <div class="status">
+          <i></i> OPEN TO LEARNING &amp; COLLABORATION
+        </div>
+
+        <p class="kicker">HELLO, I'M</p>
+
+        <h1>Theekshana Fernando<span class="cyan">.</span></h1>
+
+        <h2>
+          ICT Undergraduate <span class="cyan">&amp;</span><br>
+          Future Software Developer
+        </h2>
+
+        <p class="hero-description">
+          I’m passionate about technology, creative problem-solving,
+          and building digital experiences. Every project is a new
+          opportunity to learn, create, and grow.
+        </p>
+
+        <div class="hero-buttons">
+
+          <a class="button button-primary" href="#projects">
+            Explore My Work <span>↗</span>
+          </a>
+
+          <!-- HERO GET IN TOUCH BUTTON - DOWNLOAD CV -->
+          <a class="button button-outline cv-download"
+             href="Kanishka_Theekshana_CV.pdf"
+             download="Kanishka_Theekshana_CV.pdf">
+            Get In Touch <span>↓</span>
+          </a>
+
+        </div>
+
+        <div class="hero-metrics">
+          <div>
+            <b>01</b>
+            <small>Curious Mind</small>
+          </div>
+
+          <div>
+            <b>∞</b>
+            <small>Learning Mode</small>
+          </div>
+
+          <div>
+            <b>100%</b>
+            <small>Dedication</small>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- PROFILE IMAGE STAGE -->
+      <div class="hero-stage reveal" id="heroStage">
+
+        <div class="stage-ring ring-one"></div>
+        <div class="stage-ring ring-two"></div>
+        <div class="stage-glow"></div>
+
+        <div class="profile-shell" id="profileShell">
+
+          <div class="profile-edge"></div>
+
+          <img src="profile.jpg"
+               alt="Theekshana Fernando profile photo"
+               class="profile-photo">
+
+          <div class="photo-label">
+            <span>01</span> THE PERSON BEHIND THE CODE
+          </div>
+
+        </div>
+
+        <div class="floating-card code-float">
+
+          <div class="float-heading">
+            <span class="live-dot"></span> DEVELOPER MODE
+          </div>
+
+          <code>
+            <i>const</i> passion = "technology";<br>
+            <i>while</i> (learning) {<br>
+            &nbsp; build();<br>
+            &nbsp; improve();<br>
+            }
+          </code>
+
+        </div>
+
+        <div class="floating-card orbit-float">
+          <b>⌘</b>
+          <span>CREATE<br>YOUR FUTURE</span>
+        </div>
+
+        <div class="stage-caption">
+          CREATIVITY <span>×</span> TECHNOLOGY <span>×</span> INNOVATION
+        </div>
+
+      </div>
+
+      <a href="#about" class="scroll-hint">
+        <span></span> SCROLL TO EXPLORE
+      </a>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="content-section section-wrap" id="about">
+
+      <div class="section-title reveal">
+        <p class="kicker">A LITTLE INTRODUCTION</p>
+        <h2>About <span class="cyan">Me</span></h2>
+        <p>Curious by nature. Focused on what’s next.</p>
+      </div>
+
+      <div class="about-layout">
+
+        <article class="glass-panel about-main reveal">
+
+          <span class="section-index">01 / WHO I AM</span>
+
+          <h3>
+            Learning today.<br>
+            <span>Building tomorrow.</span>
+          </h3>
+
+          <p>
+            I’m an Information and Communication Technology undergraduate
+            with a strong interest in software development and modern
+            web technologies. I enjoy exploring new tools, understanding
+            how systems work, and turning ideas into useful digital solutions.
+          </p>
+
+          <p>
+            This portfolio is a place to share my projects, skills,
+            and progress as I grow in the world of technology.
+          </p>
+
+        </article>
+
+        <div class="about-details">
+
+          <div class="detail-card glass-panel reveal">
+            <span class="detail-icon">⌖</span>
+            <div>
+              <small>LOCATION</small>
+              <b>Sri Lanka</b>
+            </div>
+          </div>
+
+          <div class="detail-card glass-panel reveal">
+            <span class="detail-icon">▤</span>
+            <div>
+              <small>FIELD OF STUDY</small>
+              <b>Bachelor of Information and Communication Technology (Honours)</b>
+            </div>
+          </div>
+
+          <div class="detail-card glass-panel reveal">
+            <span class="detail-icon">⌘</span>
+            <div>
+              <small>INTERESTS</small>
+              <b>Software · Web · Technology</b>
+            </div>
+          </div>
+
+          <div class="detail-card glass-panel reveal">
+            <span class="detail-icon">✦</span>
+            <div>
+              <small>MY APPROACH</small>
+              <b>Learn · Build · Improve</b>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="content-section section-wrap" id="skills">
+
+      <div class="section-title reveal">
+        <p class="kicker">MY TOOLKIT</p>
+        <h2>Technical <span class="cyan">Skills</span></h2>
+        <p>Technologies I’m learning and practising.</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <article class="skill-card glass-panel reveal">
+          <span class="skill-number">01</span>
+          <div class="skill-glyph">&lt;/&gt;</div>
+          <h3>HTML &amp; CSS</h3>
+          <p>Web structure and styling</p>
+          <div class="skill-track"><i style="width:72%"></i></div>
+        </article>
+
+        <article class="skill-card glass-panel reveal">
+          <span class="skill-number">02</span>
+          <div class="skill-glyph">JS</div>
+          <h3>JavaScript</h3>
+          <p>Interactive web experiences</p>
+          <div class="skill-track"><i style="width:48%"></i></div>
+        </article>
+
+        <article class="skill-card glass-panel reveal">
+          <span class="skill-number">03</span>
+          <div class="skill-glyph">J</div>
+          <h3>Java</h3>
+          <p>Programming fundamentals</p>
+          <div class="skill-track"><i style="width:52%"></i></div>
+        </article>
+
+        <article class="skill-card glass-panel reveal">
+          <span class="skill-number">04</span>
+          <div class="skill-glyph">▦</div>
+          <h3>SQL</h3>
+          <p>Database fundamentals</p>
+          <div class="skill-track"><i style="width:42%"></i></div>
+        </article>
+
+      </div>
+
+      <p class="note">
+        Sample skill levels — update these to match your real experience.
+      </p>
+
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="content-section section-wrap" id="projects">
+
+      <div class="section-title reveal">
+        <p class="kicker">THINGS I HAVE BUILT</p>
+        <h2>Featured <span class="cyan">Projects</span></h2>
+        <p>Replace these sample cards with your own university and personal projects.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card glass-panel reveal">
+
+          <div class="project-visual visual-one">
+            <span class="project-id">PROJECT / 01</span>
+            <img src="project1.jpg" alt="Smart Classroom Project" class="project-image">
+            <span class="visual-link">↗</span>
+          </div>
+
+          <div class="project-copy">
+            <small>I O T</small>
+            <h3>Smart Class Room</h3>
+
+            <p>
+              Developed using Arduino and a C# desktop interface,
+              this IoT-based system integrates hardware sensors
+              with real-time software control for smart classroom management.
+            </p>
+
+            <div class="tag-row">
+              <span>Arduino</span>
+              <span>C#</span>
+            </div>
+
+            <div class="project-actions">
+              <a href="https://github.com/kanishkatheekshana/Arduino-Project" class="cyber-btn" target="_blank" rel="noopener noreferrer">
+                <span>View Project</span>
+                <span>↗</span>
+              </a>
+              <a href="smart-classroom-certificate.html" class="cyber-btn">
+                <span>View Certificate</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </div>
+
+        </article>
+
+        <article class="project-card glass-panel reveal">
+
+          <div class="project-visual visual-two">
+            <span class="project-id">PROJECT / 02</span>
+            <img src="project2.jpg" alt="Student Hostel Management System" class="project-image">
+            <span class="visual-link">↗</span>
+          </div>
+
+          <div class="project-copy">
+            <small>PROGRAMMING</small>
+            <h3>Student Hostel Management System</h3>
+
+            <p>
+              Developed using C#, this system automates student registration,
+              room assignments, and database management for university hostels.
+            </p>
+
+            <div class="tag-row">
+              <span>C#</span>
+              <span>SQL</span>
+            </div>
+
+            <a href="https://github.com/kanishkatheekshana/Student-Hostel-Management-System" class="cyber-btn" target="_blank" rel="noopener noreferrer">
+              <span>View Project</span>
+              <span>↗</span>
+            </a>
+          </div>
+
+        </article>
+
+        <article class="project-card glass-panel reveal project-center">
+
+          <div class="project-visual visual-one">
+            <span class="project-id">PROJECT / 03</span>
+            <img src="project3.jpg" alt="Personal Web Project" class="project-image">
+            <span class="visual-link">↗</span>
+          </div>
+
+          <div class="project-copy">
+            <small>WEB DEVELOPMENT</small>
+            <h3>Student Performance Prediction</h3>
+
+            <p>
+              EduMetric is a responsive learning-analytics dashboard designed to visualize student outcomes and demonstrate early-support estimation using sample data.
+            </p>
+
+            <div class="tag-row">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Python</span>
+
+            </div>
+
+            <a href="https://github.com/kanishkatheekshana/Student-Performance-Prediction" class="cyber-btn" target="_blank" rel="noopener noreferrer">
+              <span>View Project</span>
+              <span>↗</span>
+            </a>
+            <a href="https://kanishkatheekshana.github.io/Student-Performance-Prediction/" class="cyber-btn" target="_blank" rel="noopener noreferrer">
+              <span>View Live Site</span>
+              <span>↗</span>
+            </a>
+          </div>
+
+        </article>
+
+      </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section class="content-section section-wrap" id="education">
+
+      <div class="section-title reveal">
+        <p class="kicker">WHERE I'M HEADED</p>
+        <h2>Education <span class="cyan">&amp; Journey</span></h2>
+        <p>Every milestone is part of the process.</p>
+      </div>
+
+      <div class="timeline glass-panel reveal">
+
+        <div class="timeline-rule"></div>
+
+        <article class="timeline-entry">
+          <i></i>
+          <small>CURRENT</small>
+          <h3>Bachelor of Information and Communication Technology (Honours)</h3>
+          <p>University of Vavuniya · Bachelor of Information and Communication Technology (Honours)</p>
+        </article>
+
+        <article class="timeline-entry">
+          <i></i>
+          <small>ONGOING</small>
+          <h3>Learning &amp; Personal Development</h3>
+          <p>Add certificates, workshops, online courses, and new skills as you complete them.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section section-wrap" id="contact">
+
+      <div class="contact-box glass-panel reveal">
+
+        <div class="contact-heading">
+
+          <p class="kicker">LET'S CONNECT</p>
+
+          <h2>
+            Have an idea?<br>
+            <span class="cyan">Let's make it real.</span>
+          </h2>
+
+          <p class="contact-description">
+            I'm always happy to connect, learn from others, and explore
+            opportunities to create something meaningful. Feel free to
+            send me a message!
+          </p>
+
+        </div>
+
+        <form class="contact-form" id="contactForm">
+
+          <div class="form-group">
+            <label for="contactName">Your name</label>
+            <input type="text" id="contactName" name="name"
+              placeholder="What should I call you?"
+              maxlength="80" autocomplete="name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="contactEmail">Email address</label>
+            <input type="email" id="contactEmail" name="email"
+              placeholder="you@example.com"
+              maxlength="120" autocomplete="email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="contactMessage">Your message</label>
+            <textarea id="contactMessage" name="message"
+              placeholder="Share a quick note about what you're working on..."
+              rows="5" maxlength="3000" required></textarea>
+          </div>
+
+          <button type="submit" class="contact-submit">
+            <span>Open mail draft</span>
+
+            <svg width="19" height="19" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round"
+              aria-hidden="true">
+              <path d="M7 17L17 7M7 7h10v10"/>
+            </svg>
+          </button>
+
+          <p class="form-note">
+            Opens your email client with a pre-filled draft;
+            nothing is sent directly from the page.
+          </p>
+
+        </form>
+
+        <div class="contact-quick-info">
+
+          <a href="mailto:kanishkatheekshana247@gmail.com">
+            <span>✉</span>
+            kanishkatheekshana247@gmail.com
+          </a>
+
+          <a href="tel:+94778543830">
+            <span>☎</span>
+            +94 77 854 3830
+          </a>
+
+        </div>
+
+        <div class="contact-divider"></div>
+
+        <div class="social-links">
+          <a href="https://github.com/kanishkatheekshana"
+             target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+
+          <a href="https://www.linkedin.com/in/kanishka-theekshana-6842a6377/"
+             target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+
+        <div class="contact-footer">
+          <span class="online-dot"></span>
+          AVAILABLE FOR CONNECTIONS
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <a class="logo" href="#home">
+      <span class="logo-symbol">T F</span>
+      <span>
+        <b>Theekshana Fernando</b>
+        <small>IT STUDENT / DEVELOPER</small>
+      </span>
+    </a>
+
+    <p>
+      Designed to learn. Built to grow. ©
+      <span id="year"></span>
+    </p>
+
+    <a href="#home" class="back-top">BACK TO TOP ↑</a>
+
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="script.js"></script>
+
+  <!-- CONTACT EMAIL FORM -->
+  <script>
+
+    document.getElementById("contactForm").addEventListener("submit", function(event) {
+
+      event.preventDefault();
+
+      const name = document.getElementById("contactName").value.trim();
+      const senderEmail = document.getElementById("contactEmail").value.trim();
+      const message = document.getElementById("contactMessage").value.trim();
+
+      if (!name || !senderEmail || !message) {
+        alert("Please complete all fields.");
+        return;
+      }
+
+      const recipient = "kanishkatheekshana247@gmail.com";
+
+      const subject = encodeURIComponent("Portfolio Contact - " + name);
+
+      const body = encodeURIComponent(
+        "Hello Theekshana,\n\n" + message +
+        "\n\n-------------------------\nSender Name: " + name +
+        "\nSender Email: " + senderEmail
+      );
+
+      window.location.href =
+        "mailto:" + recipient +
+        "?subject=" + subject +
+        "&body=" + body;
+
+    });
+
+  </script>
+
+</body>
+</html>
